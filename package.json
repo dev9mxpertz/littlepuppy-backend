@@ -1,0 +1,22 @@
+{
+  "name": "littlepuppy-backend",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "firebase-admin": "^11.0.0",
+    "body-parser": "^1.20.2",
+    "axios": "^1.4.0",
+    "node-cron": "^3.0.2",
+    "mercadopago": "^2.4.0",
+    "dotenv": "^16.0.0",
+    "cors": "^2.8.5"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
